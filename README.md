@@ -1,2 +1,0 @@
-# html-css
-training program 
